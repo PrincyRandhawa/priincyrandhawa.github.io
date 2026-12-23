@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Princy Randhawa | AI and Machine Learning Researcher</title>
+<meta name="description" content="Dr. Princy Randhawa, Associate Professor and AI/ML researcher: publications, awards, patents and talks.">
+
+<style>
+/* ===== 1. COLOURS: change these to restyle the whole site ===== */
+:root {
+  --background: #0b0f0e;
+  --card: #1a2022;
+  --text: #f1f1ee;
+  --muted: #b5bdb9;
+  --green: #4fc3a8;
+  --copper: #d08a5e;
+}
+
+/* ===== 2. GENERAL ===== */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; background: var(--background); color: var(--text);
+       font: 17px/1.6 Roboto, "Segoe UI", Arial, sans-serif; }
+a { color: var(--green); }
+section { max-width: 1050px; margin: 0 auto; padding: 48px 20px; }
+h2 { color: var(--copper); border-bottom: 3px solid var(--copper);
+     display: inline-block; margin: 0 0 24px; }
+h3 { margin: 0 0 4px; font-size: 1.05rem; }
+
+/* ===== 3. MENU ===== */
+header { position: sticky; top: 0; z-index: 10; background: #fff; }
+nav { max-width: 1050px; margin: 0 auto; padding: 12px 20px;
+      display: flex; flex-wrap: wrap; gap: 4px 22px; align-items: center; }
+nav a { color: #00604f; text-decoration: none; font-weight: 600; font-size: .95rem; }
+nav a:hover { text-decoration: underline; }
+nav .name { font-size: 1.3rem; font-weight: 700; margin-right: auto; }
+
+/* ===== 4. TOP PROFILE ===== */
+.profile { text-align: center; }
+.profile h1 { color: var(--green); margin: 16px 0 8px; font-size: 2.3rem; line-height: 1.2; }
+.profile p { max-width: 720px; margin: 0 auto 16px; }
+.photo { width: 210px; height: 210px; border-radius: 50%; object-fit: cover;
+         border: 4px solid var(--copper); background: var(--card); }
+.buttons a { display: inline-block; margin: 4px; padding: 8px 18px; border-radius: 20px;
+             background: var(--green); color: #06231c; text-decoration: none; font-weight: 600; }
+
+/* ===== 5. CARDS, LISTS, GALLERY ===== */
+.cards { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
+.card { background: var(--card); border-left: 3px solid var(--copper);
+        border-radius: 8px; padding: 18px; }
+.card p { margin: 6px 0 0; }
+.date { color: var(--muted); font-size: .9rem; }
+li { margin-bottom: 14px; overflow-wrap: anywhere; }
+.gallery { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.gallery img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; }
+footer { text-align: center; padding: 24px; color: var(--muted); }
+</style>
+</head>
+
+<body>
+
+<!-- ========== MENU: each href="#x" jumps to the section with id="x" ========== -->
+<header>
+  <nav>
+    <a class="name" href="#home">Princy Randhawa</a>
+    <a href="#about">About</a>
+    <a href="#journals">Journals</a>
+    <a href="#conferences">Conferences</a>
+    <a href="#awards">Awards</a>
+    <a href="#patents">Patents</a>
+    <a href="#talks">Talks</a>
+  </nav>
+</header>
+
+<!-- ========== HOME: put photo.jpg in the same folder as this file ========== -->
+<section id="home" class="profile">
+  <img class="photo" src="photo.jpg" alt="Dr. Princy Randhawa">
+  <h1>Dr. Princy Randhawa</h1>
+  <p>Associate Professor | Research Fellow at INTI University, Malaysia | IEEE Senior Member</p>
+  <p>Machine learning and AI researcher and educator with over 12 years of experience in teaching and industry.</p>
+  <div class="buttons">
+    <a href="https://www.linkedin.com/in/dr-princy-randhawa/">LinkedIn</a>
+    <a href="https://www.instagram.com/randhawa_prinncy/">Instagram</a>
+    <a href="https://www.facebook.com/randhawa.prinncy/">Facebook</a>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section id="about">
+  <h2>About</h2>
+  <p>I am an Associate Professor in the AI/ML Department at Dayanand Sagar University, Bengaluru. Before that I worked at Manipal University Jaipur for 10 years. My PhD is in machine learning for wearable technology, and I teach control systems, machine learning, IoT and data analytics.</p>
+  <div class="cards">
+    <div class="card"><h3>PhD, Smart Jacket for Violent Motion Classification using ML</h3><span class="date">Manipal University Jaipur, 2021</span></div>
+    <div class="card"><h3>MBA, Business Analytics and Data Science</h3><span class="date">Manipal University Jaipur, 2024</span></div>
+    <div class="card"><h3>M.Tech, Control Systems</h3><span class="date">Manipal Institute of Technology, 2013</span></div>
+  </div>
+</section>
+
+<!-- ========== JOURNALS: to add a paper, copy one <li>...</li> and edit it ========== -->
+<section id="journals">
+  <h2>Journal Publications</h2>
+  <ol>
+    <li>Kaur, M., Randhawa, P., Jaiswal, J., Dubal, D., Bulakhe, R. N., Balakrishnan, D., &amp; Naik, N. (2026). Data-driven materials science using machine learning and computational modeling. <em>Computers, Materials &amp; Continua</em>. <a href="https://doi.org/10.32604/cmc.2026.079503">View paper</a></li>
+    <li>Randhawa, P., Sankaran, M., Jooluri, N., Chaudhary, A., Kesavalalji, R., Garine, R., &amp; Naik, N. (2026). An analytical framework for blockchain-enabled Internet of Things in transparent supply chain systems. <em>Supply Chain Analytics</em>, 100211. <a href="https://doi.org/10.1016/j.sca.2026.100211">View paper</a></li>
+  </ol>
+</section>
+
+<!-- ========== CONFERENCES ========== -->
+<section id="conferences">
+  <h2>Conferences</h2>
+  <ol>
+    <li>Sharma, S., &amp; Randhawa, P. (2024). IoT-Powered AC Temperature Management for Eco-Smart Infrastructures. <em>IDCIoT 2024</em>, 59-63.</li>
+    <li>Randhawa, P., Shanthagiri, V., Mour, R., &amp; Kumar, A. (2018). Design and development of smart jacket for posture detection. <em>ICSCEE 2018</em>, 1-5.</li>
+  </ol>
+</section>
+
+<!-- ========== AWARDS: to add one, copy a whole <div class="card">...</div> ========== -->
+<section id="awards">
+  <h2>Awards</h2>
+  <div class="cards">
+    <div class="card"><h3>Seal of Excellence</h3><span class="date">2025</span><p>European Commission, Marie Skłodowska-Curie Actions (MSCA PF 2025), for the project SOLOSAFE.</p></div>
+    <div class="card"><h3>Best Paper Award (Wiley)</h3><span class="date">June 2025</span><p>AMSCA-2025, Sungkyunkwan University, Suwon, Korea.</p></div>
+    <div class="card"><h3>Dr. Ramdas Pai Professional Excellence Award</h3><span class="date">November 2024</span><p>For outstanding performance in the academic year 2023-24.</p></div>
+  </div>
+</section>
+
+<!-- ========== PATENTS ========== -->
+<section id="patents">
+  <h2>Patents</h2>
+  <div class="cards">
+    <div class="card"><h3>Smart Ortho Suit</h3><span class="date">March 2025</span><p>Application no. 202511021596 A</p></div>
+    <div class="card"><h3>A Smart Belt to Detect Abdominal Cancer</h3><span class="date">March 2025</span><p>Application no. 202511021595 A</p></div>
+  </div>
+</section>
+
+<!-- ========== TALKS ========== -->
+<section id="talks">
+  <h2>Invited Talks</h2>
+  <div class="cards">
+    <div class="card"><h3>Invited Speaker, ICCIDC-2025</h3><span class="date">9 October 2025</span><p>Bali, Indonesia</p></div>
+    <div class="card"><h3>Machine Learning in Industrial Engineering: A Case Study</h3><span class="date">3 October 2025</span><p>Manipal Institute of Technology, Manipal</p></div>
+  </div>
+</section>
+
+<!-- ========== GALLERY: make a folder called "images", put photos in it,
+     then delete this line and the closing arrow line below to switch it on
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="images/1.jpg" alt="Describe the photo" loading="lazy">
+    <img src="images/2.jpg" alt="Describe the photo" loading="lazy">
+  </div>
+</section>
+========== -->
+
+<footer>&copy; 2026 Princy Randhawa</footer>
+
+</body>
+</html>
